@@ -113,6 +113,7 @@
   <section style="margin-top: 72px">
     <h2 style="margin: 0 0 20px; font-size: 15px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: oklch(0.44 0.09 55)">News</h2>
     <div class="news-list {{ newsClass }}" style="display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.55">
+      <div style="display: flex; gap: 18px"><span style="flex: 0 0 84px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8A8578; padding-top: 2px">Dec 2026</span><span>One paper has been accepted to <strong>ICLR 2027</strong>!</span></div>
       <div style="display: flex; gap: 18px"><span style="flex: 0 0 84px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8A8578; padding-top: 2px">Dec 2026</span><span><a href="https://arxiv.org/abs/2610.01595"><em>Before It Fades</em></a> presented at <strong>NeurIPS 2026</strong> in Sydney, Australia<img src="assets/flags/au.svg" alt="Australian flag" style="display: inline-block; height: 0.8em; width: auto; vertical-align: -0.05em; margin-left: 5px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1)">.</span></div>
       <div style="display: flex; gap: 18px"><span style="flex: 0 0 84px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8A8578; padding-top: 2px">Sep 2026</span><span>One paper has been accepted to <strong>NeurIPS 2026</strong>!</span></div>
       <div style="display: flex; gap: 18px"><span style="flex: 0 0 84px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8A8578; padding-top: 2px">Apr 2026</span><span><a href="https://arxiv.org/abs/2602.05534"><em>SSG</em></a> presented at <strong>ICLR 2026</strong> in Rio de Janeiro, Brazil<img src="assets/flags/br.svg" alt="Brazilian flag" style="display: inline-block; height: 0.8em; width: auto; vertical-align: -0.05em; margin-left: 5px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1)">.</span></div>
@@ -122,32 +123,6 @@
       <div style="display: flex; gap: 18px"><span style="flex: 0 0 84px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8A8578; padding-top: 2px">Jul 2025</span><span>One paper has been accepted to <strong>ACM Multimedia 2025</strong>!</span></div>
     </div>
     <button type="button" class="news-more" onClick="{{ toggleNews }}" aria-expanded="{{ newsExpanded }}" style="align-self: flex-start; margin-top: 14px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B675E; background: none; border: 1px solid #DDD9CF; border-radius: 999px; padding: 0 12px; height: 28px; box-sizing: border-box; cursor: pointer; white-space: nowrap; transition: color 0.15s, border-color 0.15s, background 0.15s" style-hover="border-color: oklch(0.4 0.085 55); color: oklch(0.4 0.085 55); background: oklch(0.96 0.02 80)">{{ newsToggleLabel }}</button>
-  </section>
-  </sc-if>
-
-  <sc-if value="{{ showUnderReview }}" hint-placeholder-val="{{ true }}">
-  <section style="margin-top: 72px">
-    <h2 style="margin: 0 0 24px; font-size: 15px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: oklch(0.44 0.09 55)">Papers Under Review</h2>
-    <div style="display: flex; flex-direction: column; gap: 32px">
-      <article class="pub-card" style="display: flex; gap: 24px; align-items: flex-start">
-        <sc-if value="{{ showThumbnails }}" hint-placeholder-val="{{ true }}">
-        <div style="flex: 0 0 280px; height: 180px; box-sizing: border-box; padding: 8px; background: #FFFFFF; border-radius: 8px; margin-top: 4px">
-          <img src="uploads/veto_web.png" alt="VETO overview" style="display: block; width: 100%; height: 100%; object-fit: contain">
-        </div>
-        </sc-if>
-        <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
-          <h3 style="margin: 0; font-size: 18px; font-weight: 600; line-height: 1.4; text-wrap: pretty"><a href="https://arxiv.org/abs/2611.25776" style="color: #1E1C18; border-bottom-color: #C9C4B8">Suppressing the Shortcut Hidden Behind the Gains of VideoLLM Fine-Tuning</a></h3>
-          <p style="margin: 0; font-size: 15px; color: #57534A; line-height: 1.5"><strong style="color: #1E1C18">Youngwoo Shin</strong>, Jongsuk Kim&dagger;, Junmo Kim&dagger;</p>
-          <p style="margin: 0; font-size: 14.5px; color: #57534A; line-height: 1.55; text-wrap: pretty">Suppressing the shortcut that fine-tuning builds in VideoLLMs by intervening on the update through projection.</p>
-          <div class="pub-tags" style="display: flex; gap: 6px; margin-top: 4px; font-family: 'IBM Plex Mono', monospace">
-          <span style="border: 1px solid oklch(0.88 0.04 80); border-radius: 4px; padding: 3px 8px; font-size: 11px; background: oklch(0.96 0.02 80); color: oklch(0.38 0.075 55)">Interpretability</span><span style="border: 1px solid oklch(0.88 0.04 80); border-radius: 4px; padding: 3px 8px; font-size: 11px; background: oklch(0.96 0.02 80); color: oklch(0.38 0.075 55)">Temporal Reasoning</span><span style="border: 1px solid oklch(0.88 0.04 80); border-radius: 4px; padding: 3px 8px; font-size: 11px; background: oklch(0.96 0.02 80); color: oklch(0.38 0.075 55)">Multimodal Learning</span>
-          </div>
-          <div class="pub-links" style="display: flex; gap: 12px; margin-top: 2px; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
-            <a href="https://arxiv.org/abs/2611.25776" style="border: 1px solid #DDD9CF; border-radius: 6px; padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px" style-hover="border-color: oklch(0.4 0.085 55); background: oklch(0.96 0.02 80)"><i class="ai ai-arxiv"></i>arXiv</a><a href="https://github.com/Youngwoo-git/VETO" style="border: 1px solid #DDD9CF; border-radius: 6px; padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px" style-hover="border-color: oklch(0.4 0.085 55); background: oklch(0.96 0.02 80)"><i class="fa-brands fa-github"></i>code</a><button type="button" onClick="{{ copyBibVETO }}" style="font: inherit; color: oklch(0.4 0.085 55); background: none; cursor: pointer; border: 1px solid #DDD9CF; border-radius: 6px; padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px" style-hover="border-color: oklch(0.4 0.085 55); background: oklch(0.96 0.02 80)"><i class="{{ bibIconVETO }}" style="color: {{ bibIconColorVETO }}"></i>{{ bibLabelVETO }}</button>
-          </div>
-        </div>
-      </article>
-    </div>
   </section>
   </sc-if>
 
@@ -169,6 +144,28 @@
       </div>
     </div>
     <div style="display: flex; flex-direction: {{ pubSortDir }}; gap: 32px">
+
+      <sc-if value="{{ showVETO }}" hint-placeholder-val="{{ true }}">
+      <article class="pub-card" style="display: flex; gap: 24px; align-items: flex-start">
+        <sc-if value="{{ showThumbnails }}" hint-placeholder-val="{{ true }}">
+        <div style="flex: 0 0 280px; height: 180px; box-sizing: border-box; padding: 8px; background: #FFFFFF; border-radius: 8px; margin-top: 4px">
+          <img src="uploads/veto_web.png" alt="VETO overview" style="display: block; width: 100%; height: 100%; object-fit: contain">
+        </div>
+        </sc-if>
+        <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+          <h3 style="margin: 0; font-size: 18px; font-weight: 600; line-height: 1.4; text-wrap: pretty"><a href="https://arxiv.org/abs/2611.25776" style="color: #1E1C18; border-bottom-color: #C9C4B8">Suppressing the Shortcut Hidden Behind the Gains of VideoLLM Fine-Tuning</a></h3>
+          <p style="margin: 0; font-size: 15px; color: #57534A; line-height: 1.5"><strong style="color: #1E1C18">Youngwoo Shin</strong>, Jongsuk Kim&dagger;, Junmo Kim&dagger;</p>
+          <p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: oklch(0.55 0.11 45); font-weight: 500">ICLR 2027</p>
+          <p style="margin: 0; font-size: 14.5px; color: #57534A; line-height: 1.55; text-wrap: pretty">Suppressing the shortcut that fine-tuning builds in VideoLLMs by intervening on the update through projection.</p>
+          <div class="pub-tags" style="display: flex; gap: 6px; margin-top: 4px; font-family: 'IBM Plex Mono', monospace">
+          <span style="border: 1px solid oklch(0.88 0.04 80); border-radius: 4px; padding: 3px 8px; font-size: 11px; background: oklch(0.96 0.02 80); color: oklch(0.38 0.075 55)">Interpretability</span><span style="border: 1px solid oklch(0.88 0.04 80); border-radius: 4px; padding: 3px 8px; font-size: 11px; background: oklch(0.96 0.02 80); color: oklch(0.38 0.075 55)">Temporal Reasoning</span><span style="border: 1px solid oklch(0.88 0.04 80); border-radius: 4px; padding: 3px 8px; font-size: 11px; background: oklch(0.96 0.02 80); color: oklch(0.38 0.075 55)">Multimodal Learning</span>
+          </div>
+          <div class="pub-links" style="display: flex; gap: 12px; margin-top: 2px; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+            <a href="https://arxiv.org/abs/2611.25776" style="border: 1px solid #DDD9CF; border-radius: 6px; padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px" style-hover="border-color: oklch(0.4 0.085 55); background: oklch(0.96 0.02 80)"><i class="ai ai-arxiv"></i>arXiv</a><a href="https://openreview.net/forum?id=PPII4JrkqX" style="border: 1px solid #DDD9CF; border-radius: 6px; padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px" style-hover="border-color: oklch(0.4 0.085 55); background: oklch(0.96 0.02 80)"><i class="fa-solid fa-book-open"></i>OpenReview</a><a href="https://github.com/Youngwoo-git/VETO" style="border: 1px solid #DDD9CF; border-radius: 6px; padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px" style-hover="border-color: oklch(0.4 0.085 55); background: oklch(0.96 0.02 80)"><i class="fa-brands fa-github"></i>code</a><button type="button" onClick="{{ copyBibVETO }}" style="font: inherit; color: oklch(0.4 0.085 55); background: none; cursor: pointer; border: 1px solid #DDD9CF; border-radius: 6px; padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px" style-hover="border-color: oklch(0.4 0.085 55); background: oklch(0.96 0.02 80)"><i class="{{ bibIconVETO }}" style="color: {{ bibIconColorVETO }}"></i>{{ bibLabelVETO }}</button>
+          </div>
+        </div>
+      </article>
+      </sc-if>
 
       <sc-if value="{{ showBIF }}" hint-placeholder-val="{{ true }}">
       <article class="pub-card" style="display: flex; gap: 24px; align-items: flex-start">
@@ -382,14 +379,12 @@ class Component extends DCLogic {
       } catch (e) {}
     }
     const bib = {
-      VETO: `@misc{shin2026veto,
-  title={Suppressing the Shortcut Hidden Behind the Gains of VideoLLM Fine-Tuning},
+      VETO: `@inproceedings{shin2027veto,
+  title={Suppressing the Shortcut Hidden Behind the Gains of Video{LLM} Fine-Tuning},
   author={Youngwoo Shin and Jongsuk Kim and Junmo Kim},
-  year={2026},
-  eprint={2611.25776},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2611.25776},
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027},
+  url={https://openreview.net/forum?id=PPII4JrkqX}
 }`,
       BIF: `@inproceedings{shin2026before,
   title={Before It Fades: Reinforcing Temporal Representations at Inference Time in Video{LLM}s},
@@ -434,7 +429,7 @@ class Component extends DCLogic {
     const bibLabel = (k) => this.state.copied === k ? 'copied!' : 'BibTeX';
     const bibIcon = (k) => this.state.copied === k ? 'fa-solid fa-check' : 'fa-solid fa-quote-right';
     const bibIconColor = (k) => this.state.copied === k ? '#2E7D32' : 'inherit';
-    const tags = { bif: ['interpretability', 'temporal', 'multimodal'], ssg: ['interpretability', 'generative'], b4dl: ['temporal', 'multimodal'] };
+    const tags = { veto: ['interpretability', 'temporal', 'multimodal'], bif: ['interpretability', 'temporal', 'multimodal'], ssg: ['interpretability', 'generative'], b4dl: ['temporal', 'multimodal'] };
     return {
       pubSortDir: this.state.sortNewest ? 'column' : 'column-reverse',
       sortLabel: this.state.sortNewest ? 'newest first ↓' : 'oldest first ↑',
@@ -460,6 +455,7 @@ class Component extends DCLogic {
       showBIF: f === 'all' || tags.bif.includes(f),
       showSSG: f === 'all' || tags.ssg.includes(f),
       showB4DL: f === 'all' || tags.b4dl.includes(f),
+      showVETO: f === 'all' || tags.veto.includes(f),
       showNews: this.props.showNews ?? true,
       showThumbnails: this.props.showThumbnails ?? true,
       showUnderReview: this.props.showUnderReview ?? true,
